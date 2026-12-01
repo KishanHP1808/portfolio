@@ -12,6 +12,7 @@ import {
   X,
   Shield,
   Loader2,
+  TrendingUp,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import {
@@ -21,6 +22,7 @@ import {
   UserProfileDoc,
 } from '../services/firebaseService';
 import { PROJECTS } from '../data/portfolioData';
+import { SkillPointsProgressionChart } from './SkillPointsProgressionChart';
 
 interface AuthProfileModalProps {
   isOpen: boolean;

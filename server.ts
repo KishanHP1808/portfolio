@@ -744,6 +744,7 @@ function buildContributionMatrix(events: Array<{ created_at: string; type: strin
 }
 
 app.get('/api/github-stats', githubRateLimiter, async (req, res) => {
+  res.setHeader('Content-Type', 'application/json');
   try {
     const now = Date.now();
     const forceRefresh = req.query.refresh === 'true';
@@ -954,12 +955,12 @@ interface GoogleSkillsState {
 
 let googleSkillsData: GoogleSkillsState = {
   accountEmail: '4mn24ci023@gmail.com',
-  totalPoints: 2850,
-  tier: 'Google Cloud Arcade Legend // Gold Architect',
-  skillBadgesCount: 24,
-  questsCompleted: 16,
-  labsCompleted: 98,
-  arcadeMilestone: 'Tier 3 Champion - Elite Finisher',
+  totalPoints: 3250,
+  tier: 'Google Cloud Arcade Elite Legend // Master Architect',
+  skillBadgesCount: 28,
+  questsCompleted: 18,
+  labsCompleted: 110,
+  arcadeMilestone: 'Tier 4 Ultimate Champion - Elite Finisher',
   profileUrl: 'https://www.cloudskillsboost.google/public_profiles/4mn24ci023',
   recentBadges: [
     { name: 'Generative AI Explorer - Vertex AI & Gemini', icon: 'Sparkles', earnedDate: 'Oct 2026', category: 'AI & ML' },

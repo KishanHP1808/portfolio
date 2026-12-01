@@ -18,6 +18,7 @@ import {
 import { SKILLS } from '../data/portfolioData';
 import { SkillItem, GitWork } from '../types';
 import { useLanguage } from '../context/LanguageContext';
+import { TechStackBarChart } from './TechStackBarChart';
 
 interface GitHubStats {
   username: string;
@@ -218,6 +219,9 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({
             </div>
           </div>
         </motion.div>
+
+        {/* Tech Stack Distribution Bar Chart */}
+        <TechStackBarChart />
 
         {/* Dynamic Dominant Skill Hero Display */}
         <motion.div

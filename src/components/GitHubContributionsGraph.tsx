@@ -89,9 +89,12 @@ export const GitHubContributionsGraph: React.FC<GitHubContributionsGraphProps> =
       if (force) setRefreshing(true);
       const url = force ? '/api/github-stats?refresh=true' : '/api/github-stats';
       const res = await fetch(url);
-      if (res.ok) {
+      const contentType = res.headers.get('content-type');
+      if (res.ok && contentType && contentType.includes('application/json')) {
         const json = await res.json();
         setData(json);
+      } else {
+        console.warn('GitHub activity response not JSON or not OK', res.status);
       }
     } catch (e) {
       console.error('Failed to load GitHub activity', e);

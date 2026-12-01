@@ -266,6 +266,57 @@ export const PROJECTS: Project[] = [
     accentColor: "#00f0ff",
     liveUrl: "https://kishanhp1808.vercel.app/",
     githubUrl: "https://github.com/KishanHP1808"
+  },
+  {
+    id: "attendance-system",
+    number: "05",
+    title: "ATTENDANCE MANAGEMENT SYSTEM",
+    subtitle: "Enterprise Automated Attendance Tracking & Biometric Analytics Suite",
+    category: "Full Stack • Enterprise Systems",
+    filterCategories: ["Full Stack"],
+    year: "2026",
+    role: "Full Stack Developer & System Architect",
+    technologies: ["Python", "Django", "SQLite", "HTML5", "Bootstrap", "JavaScript"],
+    description: "An enterprise-grade attendance tracking platform designed for educational institutions and corporate teams to record daily attendance, automate report generation, and monitor punctuality.",
+    longDescription: "Attendance Management System streamlines institutional administration with secure user authentication, role-based access for faculty and students, automated daily attendance logs, and downloadable CSV/PDF statistical reports. Built with Django and SQLite for robust data integrity.",
+    highlights: [
+      "Secure multi-role authentication for administrators, faculty, and students",
+      "Automated attendance percentage calculations and low-attendance alert triggers",
+      "Comprehensive reporting dashboard with historical attendance logs and term summaries",
+      "Lightweight responsive UI optimized for desktop and mobile administrative use"
+    ],
+    challenge: "Handling concurrent attendance submissions across multiple classrooms without database locking conflicts or session dropouts.",
+    solution: "Optimized Django ORM querysets with atomic transaction blocks and indexed user foreign keys for instantaneous record insertion.",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1600&auto=format&fit=crop",
+    secondaryImage: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1200&auto=format&fit=crop",
+    accentColor: "#10b981",
+    githubUrl: "https://github.com/KishanHP1808/Attendance-management-system-"
+  },
+  {
+    id: "sahaaya",
+    number: "06",
+    title: "SAHAAYA",
+    subtitle: "Community Support & Resource Coordination Platform",
+    category: "Full Stack • Social Impact Platform",
+    filterCategories: ["Full Stack"],
+    year: "2026",
+    role: "Lead Full Stack & UI/UX Developer",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Firebase", "Node.js"],
+    description: "An intelligent community assistance platform connecting individuals in need with verified volunteers, medical resources, and emergency relief coordination.",
+    longDescription: "Sahaaya bridges the gap between community needs and immediate assistance by providing a secure, real-time platform for coordinating aid, tracking resource allocation, and facilitating transparent volunteer matching.",
+    highlights: [
+      "Real-time assistance request tracking and priority dispatch dashboard",
+      "Verified volunteer directory with geolocation matching and skill tags",
+      "Secure authentication and encrypted communication channels for community safety",
+      "Responsive, high-accessibility UI optimized for emergency mobile access"
+    ],
+    challenge: "Ensuring low latency and high availability during critical support broadcasts and resource requests.",
+    solution: "Implemented decentralized event handling and cached database state with offline-first PWA resilience.",
+    image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=1600&auto=format&fit=crop",
+    secondaryImage: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb9?q=80&w=1200&auto=format&fit=crop",
+    accentColor: "#ec4899",
+    liveUrl: "https://sahaaya-1824.ai.studio/",
+    githubUrl: "https://github.com/KishanHP1808"
   }
 ];
 
@@ -300,6 +351,18 @@ export const SKILLS: SkillItem[] = [
           "Constructed Django 5 REST Framework backend with comprehensive agricultural database",
           "Authored automated database seeding script (seed_database.py) with regional crop schemas",
           "Dockerized backend deployment architecture configured for Vercel and cloud hosting"
+        ]
+      },
+      {
+        repoName: "KishanHP1808/Attendance-management-system-",
+        repoUrl: "https://github.com/KishanHP1808/Attendance-management-system-",
+        roleOrUsage: "Django Enterprise Attendance Backend & SQLite ORM",
+        primaryLanguage: "Python / Django",
+        stars: 1,
+        keyImplementations: [
+          "Developed Django backend with role-based authentication and SQLite database schema",
+          "Automated attendance record tracking and statistical report calculations",
+          "Engineered clean administrative views and data management workflows"
         ]
       },
       {
