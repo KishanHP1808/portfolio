@@ -22,6 +22,7 @@ const TECH_DATA: TechItem[] = [
   { name: 'Tailwind CSS', category: 'Frontend', proficiency: 96, usageScore: 94, color: '#06b6d4' },
   { name: 'Git & GitHub', category: 'Tools & Architecture', proficiency: 95, usageScore: 95, color: '#8b5cf6' },
   { name: 'Docker', category: 'Tools & Architecture', proficiency: 84, usageScore: 78, color: '#3b82f6' },
+  { name: 'NVIDIA Optimization', category: 'Tools & Architecture', proficiency: 90, usageScore: 88, color: '#76b900' },
   { name: 'Figma (UI/UX)', category: 'Frontend', proficiency: 92, usageScore: 90, color: '#f43f5e' },
 ];
 

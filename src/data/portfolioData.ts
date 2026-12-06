@@ -832,6 +832,26 @@ export const SKILLS: SkillItem[] = [
         ]
       }
     ]
+  },
+  {
+    name: "NVIDIA Portfolio Optimization",
+    category: "Tools & Architecture",
+    level: "Advanced",
+    highlight: "GPU-accelerated computing pipelines, performance profiling, latency reduction & AI workload efficiency",
+    gitWorks: [
+      {
+        repoName: "NVIDIA/skills (portfolio-optimization)",
+        repoUrl: "https://github.com/NVIDIA/skills",
+        roleOrUsage: "GPU Acceleration & Portfolio Optimization",
+        primaryLanguage: "Python / CUDA",
+        stars: 120,
+        keyImplementations: [
+          "Integrated NVIDIA Portfolio Optimization methodologies for high-performance AI inference",
+          "Optimized computational throughput and reduced latency for resource-intensive workloads",
+          "Profiled execution bottlenecks and applied hardware-accelerated acceleration strategies"
+        ]
+      }
+    ]
   }
 ];
 
